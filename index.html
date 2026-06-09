@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profil Digital - Muhammad Rizki Padillah</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+        }
+
+        body {
+            background: linear-gradient(135deg, #e0f2fe 0%, #bae6fd 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .profile-container {
+            background: #ffffff;
+            border-radius: 24px;
+            box-shadow: 0 15px 35px rgba(14, 165, 233, 0.15);
+            padding: 35px;
+            width: 100%;
+            max-width: 480px;
+            position: relative;
+            overflow: hidden;
+            border: 1px solid rgba(255, 255, 255, 0.8);
+        }
+
+        /* Hiasan lingkaran estetik di latar belakang kartu */
+        .profile-container::before {
+            content: '';
+            position: absolute;
+            top: -50px;
+            right: -50px;
+            width: 130px;
+            height: 130px;
+            background: #e0f2fe;
+            border-radius: 50%;
+            z-index: 1;
+        }
+
+        .profile-header {
+            position: relative;
+            z-index: 2;
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .avatar-placeholder {
+            width: 90px;
+            height: 90px;
+            background: #0ea5e9;
+            color: #ffffff;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 32px;
+            font-weight: 700;
+            margin: 0 auto 15px;
+            box-shadow: 0 8px 20px rgba(14, 165, 233, 0.3);
+            border: 4px solid #f0f9ff;
+        }
+
+        .profile-header h1 {
+            color: #0369a1;
+            font-size: 24px;
+            font-weight: 700;
+            letter-spacing: -0.5px;
+            margin-bottom: 4px;
+        }
+
+        .profile-header p {
+            color: #38bdf8;
+            font-size: 14px;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .info-section {
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+            margin-bottom: 30px;
+        }
+
+        .info-item {
+            display: flex;
+            align-items: center;
+            background: #f0f9ff;
+            padding: 14px 18px;
+            border-radius: 14px;
+            border-left: 4px solid #0ea5e9;
+            transition: transform 0.2s ease;
+        }
+
+        .info-item:hover {
+            transform: translateY(-2px);
+        }
+
+        .info-content {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .info-label {
+            font-size: 11px;
+            text-transform: uppercase;
+            color: #0284c7;
+            font-weight: 700;
+            letter-spacing: 0.5px;
+            margin-bottom: 2px;
+        }
+
+        .info-value {
+            font-size: 15px;
+            color: #1e293b;
+            font-weight: 600;
+            line-height: 1.4;
+        }
+
+        .motivation-box {
+            background: linear-gradient(135deg, #0ea5e9 0%, #0284c7 100%);
+            padding: 20px;
+            border-radius: 16px;
+            color: #ffffff;
+            text-align: center;
+            box-shadow: 0 8px 20px rgba(2, 132, 199, 0.2);
+        }
+
+        .motivation-title {
+            font-size: 11px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 8px;
+            color: #e0f2fe;
+            opacity: 0.9;
+        }
+
+        .motivation-text {
+            font-style: italic;
+            font-size: 14px;
+            line-height: 1.6;
+            font-weight: 500;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="profile-container">
+        <div class="profile-header">
+            <div class="avatar-placeholder">MR</div>
+            <h1>Muhammad Rizki Padillah</h1>
+            <p>Kartu Profil Digital</p>
+        </div>
+
+        <div class="info-section">
+            <div class="info-item">
+                <div class="info-content">
+                    <span class="info-label">Pendidikan Terakhir</span>
+                    <span class="info-value">SMA / MA Sederajat</span>
+                </div>
+            </div>
+
+            <div class="info-item">
+                <div class="info-content">
+                    <span class="info-label">Status Saat Ini</span>
+                    <span class="info-value">Mahasiswa Semester 4</span>
+                </div>
+            </div>
+
+            <div class="info-item">
+                <div class="info-content">
+                    <span class="info-label">Perguruan Tinggi</span>
+                    <span class="info-value">Universitas Islam Muhammad Arsyad Al Banjary</span>
+                </div>
+            </div>
+
+            <div class="info-item">
+                <div class="info-content">
+                    <span class="info-label">Kelas & Lokasi</span>
+                    <span class="info-value">4E Reguler Pagi Banjarmasin</span>
+                </div>
+            </div>
+
+            <div class="info-item">
+                <div class="info-content">
+                    <span class="info-label">Hobi</span>
+                    <span class="info-value">Berolahraga</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="motivation-box">
+            <div class="motivation-title">Kata Motivasi</div>
+            <div class="motivation-text">
+                "Jangan pernah berhenti ketika sudah lelah, tapi berhentilah ketika sudah selesai."
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
